@@ -1,3 +1,6 @@
 fastapi
+geopy
 uvicorn[standard]
+sqlalchemy
+httpx2
 pytest
