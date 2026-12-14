@@ -2,6 +2,8 @@
 
 ## How to Run Application
 
+Requirements: Python 3.12+. Developed and tested on 3.12; newer versions should work. Older versions are untested.
+
 ```bash
 python -m venv venv
 venv\Scripts\activate          # Windows (source venv/bin/activate else Linux/Mac)
